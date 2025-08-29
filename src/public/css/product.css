@@ -1,0 +1,274 @@
+.catalog {
+  max-width: 1512px;
+  margin: 0 auto;
+  padding: 70px 0;
+  font-family: "Hiragino Kaku Gothic Pro";
+}
+
+.catalog-inner {
+  max-width: 1432px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 0;
+}
+
+.content-header__heading {
+  font-weight: 600;
+  font-size: 32px;
+  color: #333333;
+}
+
+.btn-register {
+  padding: 13px 20px;
+  border-radius: 5px;
+  background: #FFA929;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  font-size: 16px;
+  color: #4b4b4b;
+  text-decoration: none;
+}
+
+.list {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.filters {
+  flex: 0 0 240px;
+}
+
+.filters-search__keyword-input {
+  width: 100%;
+  height: 50px;
+  padding: 14.5px 10px;
+  border-radius: 25px;
+  border: 1px solid #E0DFDE;
+  background-color: #FFFFFF;
+}
+
+.filters-search__btn {
+  width: 100%;
+  height: 44px;
+  margin: 20px 0 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: #F5C800;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px 0px #0000001A;
+}
+
+.filters-sort__label {
+  display: block;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 20px;
+  color: #333333;
+}
+
+.filters-sort__select {
+  width: 100%;
+  height: 43px;
+  padding: 0 40px 0 12px;
+  border-radius: 5px;
+  border: 1px solid #E0DFDE;
+  background-color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 300;
+  color: #4b4b4b;
+  appearance: none;
+  cursor: pointer;
+  background-image: url("/images/Polygon.png");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+}
+
+.filters-sort__select option {
+  padding: 10px;
+  border-bottom: 1px solid #E0DFDE;
+  font-size: 14px;
+  color: #4B4B4B;
+  border: none;
+}
+
+.filters-sort__select option:last-child {
+  border-bottom: none;
+}
+
+.filters-sort__wrapper::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  background-image: url("/images/Polygon.png");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: contain;
+  transition: transform 0.3s ease;
+  pointer-events: none;
+}
+
+.filters-sort__wrapper:focus-within::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.filters-sort__select option[disabled] {
+  color: #E0DFDE;
+}
+
+
+.filters-sort__tag {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 10px;
+  padding: 0 12px;
+  height: 41px;
+  border: 1px solid #F5C800;
+  border-radius: 20px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  color: #4B4B4B;
+  gap: 8px;
+}
+
+.filters-sort__tag--delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #F5C800;
+  border-radius: 50%;
+  color: #F5C800;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 374px);
+  gap: 20px;
+  flex: 1;
+}
+
+.card {
+  display: block;
+  width: 374px;
+  height: 350px;
+  border-radius: 5px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.10);
+  transition: transform 0.2s;
+
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100%;
+  height: 281px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.card-content__name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card-content__price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic Pro", sans-serif;
+}
+
+.pagination__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #f8f8f8;
+  font-size: 18px;
+  color: #4B4B4B;
+  text-decoration: none;
+}
+
+.pagination__arrow.disabled {
+  color: #BEB1A6;
+  border-color: #E0DFDE;
+  pointer-events: none;
+}
+
+.pagination__number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f8f8f8;
+  color: #4B4B4B;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pagination__number.active {
+  background: #F5C800;
+  border-color: #F5C800;
+  color: #fff;
+  font-weight: bold;
+}
+
+.pagination__dots {
+  padding: 0 8px;
+  color: #999;
+}
